@@ -4,535 +4,571 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kavusith Raja K | Software Developer — Zoho Creator & Deluge</title>
+    <title>Kavusith Raja K | Zoho &amp; Full-Stack Developer</title>
+    <meta name="description"
+        content="Kavusith Raja K — Zoho Developer at Leskode (Zoho Advanced Partner) specializing in Zoho Creator, Deluge scripting, Zoho Catalyst, REST API integrations, Java Spring Boot, and Python.">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a192f' stroke='%2364ffda' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%2364ffda' font-family='monospace' font-weight='700' font-size='24'%3EKR%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
         crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css?v=16">
 </head>
 
 <body>
-    <!-- Section Navigation Indicator -->
-    <div class="section-nav">
-        <div class="nav-dot active" data-tooltip="Home"
-            onclick="document.getElementById('header').scrollIntoView({behavior: 'smooth'})"></div>
-        <div class="nav-dot" data-tooltip="About"
-            onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'})"></div>
-        <div class="nav-dot" data-tooltip="Portfolio"
-            onclick="document.getElementById('portfolio').scrollIntoView({behavior: 'smooth'})"></div>
-        <div class="nav-dot" data-tooltip="Contact"
-            onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})"></div>
+    <!-- Fixed Left Social Rail -->
+    <div class="side-rail side-rail-left" aria-label="Social links">
+        <ul class="rail-socials">
+            <li>
+                <a href="https://github.com/kavusith" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+            </li>
+            <li>
+                <a href="https://www.linkedin.com/in/kavusith-raja-k" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </li>
+            <li>
+                <a href="mailto:kavusithkadalrajan@gmail.com" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </li>
+            <li>
+                <a href="tel:+918778354429" aria-label="Phone">
+                    <i class="fas fa-phone"></i>
+                </a>
+            </li>
+        </ul>
     </div>
-    <div id="header">
-        <div class="container">
-            <nav>
-                <ul id="sidemenu">
-                    <li><a href="#header">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#portfolio">Portfolio</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                    <i class="fas fa-times" onclick="closemenu()"></i>
-                </ul>
-                <i class="fas fa-bars" onclick="openmenu()"></i>
-            </nav>
-            <div class="header-text">
-                <p class="role-text">I'm a <span class="typing-text"></span></p>
-                <h1>Hi, I'm <span>KAVUSITH RAJA K</span><br>From Coimbatore, India</h1>
-                <p class="current-role"><i class="fas fa-briefcase"></i> Software Developer at <strong>Leskode</strong>
-                    (Zoho Advanced Partner) &bull; Zoho Creator, Deluge &amp; API Integrations</p>
-                <div class="header-btns" style="margin-top: 30px; display: flex; gap: 20px; flex-wrap: wrap;">
-                    <a href="images/Resume.pdf" download="Kavusith_Raja_K_Resume.pdf" class="btn">Download CV</a>
-                    <a href="#contact" class="btn btn-outline">Hire Me</a>
-                </div>
+
+    <!-- Fixed Right Email Rail -->
+    <div class="side-rail side-rail-right" aria-label="Email link">
+        <a href="mailto:kavusithkadalrajan@gmail.com" class="rail-email">kavusithkadalrajan@gmail.com</a>
+    </div>
+
+    <!-- Top Navigation Bar -->
+    <nav id="navbar" aria-label="Primary Navigation">
+        <div class="nav-inner">
+            <a href="#header" class="nav-logo" aria-label="Home">
+                <svg class="hex-logo" viewBox="0 0 84 96" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <polygon points="42,3 80,24 80,72 42,93 4,72 4,24" stroke="#64ffda" stroke-width="5" stroke-linejoin="round" fill="transparent"/>
+                    <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#64ffda" font-family="'JetBrains Mono', monospace" font-weight="700" font-size="30">K</text>
+                </svg>
+            </a>
+
+            <div class="nav-right-group">
+                <ol id="sidemenu" class="nav-links">
+                    <li><a href="#about"><span>01.</span> About</a></li>
+                    <li><a href="#experience"><span>02.</span> Experience</a></li>
+                    <li><a href="#portfolio"><span>03.</span> Projects</a></li>
+                    <li><a href="#credentials"><span>04.</span> Education</a></li>
+                    <li><a href="#contact"><span>05.</span> Contact</a></li>
+                    <li class="nav-resume-item">
+                        <a href="images/Resume.pdf" download="Kavusith_Raja_K_Resume.pdf" class="btn-mono-outline btn-nav-resume">
+                            Resume
+                        </a>
+                    </li>
+                    <i class="fas fa-times nav-close" onclick="closemenu()" aria-label="Close menu"></i>
+                </ol>
+                <i class="fas fa-bars nav-open" onclick="openmenu()" aria-label="Open menu"></i>
             </div>
         </div>
-    </div>
-    <!-- ---------about----------- -->
-    <div id="about">
-        <div class="container">
-            <div class="row">
-                <div class="about-col-1">
-                    <img src="images/user1.jpeg" alt="Kavusith Raja" class="about-profile-img">
-                </div>
-                <div class="about-col-2">
-                    <h1 class="sub-title">About Me</h1>
-                    <div class="tab-tittles">
-                        <p class="tab-links active-link" onclick="opentab(this, 'aboutme')">Skills</p>
-                        <p class="tab-links" onclick="opentab(this, 'experience')">Experience</p>
-                        <p class="tab-links" onclick="opentab(this, 'education')">Education</p>
-                        <p class="tab-links" onclick="opentab(this, 'achievements')">Achievements</p>
-                    </div>
+    </nav>
 
-                    <div class="tab-contents active-tab" id="aboutme">
-                        <p class="para" style="margin-bottom: 30px;">
-                            Software Developer with <strong>9+ months of hands-on experience</strong> building business
-                            applications on the <strong>Zoho platform</strong> using <strong>Deluge scripting</strong>.
-                            Skilled in workflow automation, authentication, and <strong>REST API integrations</strong>
-                            across Zoho Creator, CRM, Books, Catalyst, Bookings, Campaigns, and Flow, backed by a strong
-                            foundation in <strong>Java, Spring Boot, Python, and Django</strong>.
+    <main>
+        <!-- Hero Section -->
+        <header id="header">
+            <div class="container hero-shell">
+                <div class="header-text">
+                    <p class="hero-mono-intro">Hi, my name is</p>
+                    <h1 class="hero-name">Kavusith Raja K.</h1>
+                    <h2 class="hero-subtitle">Zoho &amp; Full-Stack Developer.</h2>
+                    <p class="hero-lead">
+                        I'm a Zoho Developer with 9+ months of hands-on experience building Zoho Creator
+                        applications, Deluge workflows, Zoho Catalyst backends, and secure REST API integrations.
+                        Currently, I'm focused on building scalable business solutions at
+                        <a href="#experience" class="hero-inline-link">Leskode (Zoho Advanced Partner)</a>.
+                    </p>
+                    <div class="header-btns">
+                        <a href="#portfolio" class="btn-mono-outline btn-hero-cta">
+                            Check out my work!
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- 01. About Me -->
+        <section id="about" class="section">
+            <div class="container section-container">
+                <h2 class="numbered-heading"><span>01.</span> About Me</h2>
+
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>
+                            I am a <strong>Software &amp; Zoho Developer</strong> with a <strong>B.E. in Computer Science and Engineering</strong>
+                            (CGPA: 8.3) from Hindusthan Institute of Technology, Coimbatore. My focus is bridging low-code enterprise
+                            agility on the Zoho platform with reliable full-stack backend engineering.
                         </p>
-                        <div class="skill-bar">
-                            <div class="skill-info">
-                                <span>Zoho Platform (Creator, CRM, Books, Catalyst, Bookings, Campaigns, Flow, Zoho One)</span>
-                            </div>
-                            <div class="progress-line"><span data-width="92%"></span></div>
-                        </div>
-                        <div class="skill-bar" style="margin-top: 20px;">
-                            <div class="skill-info">
-                                <span>Deluge Scripting, REST APIs, Authentication, JWT &amp; Role-Based Access Control (RBAC)</span>
-                            </div>
-                            <div class="progress-line"><span data-width="90%"></span></div>
-                        </div>
-                        <div class="skill-bar" style="margin-top: 20px;">
-                            <div class="skill-info">
-                                <span>Java, Spring Boot, Python, Django, Flask &amp; JavaScript</span>
-                            </div>
-                            <div class="progress-line"><span data-width="86%"></span></div>
-                        </div>
-                        <div class="skill-bar" style="margin-top: 20px;">
-                            <div class="skill-info">
-                                <span>MySQL, MongoDB, OpenCV, dlib, Chart.js &amp; React (Basic)</span>
-                            </div>
-                            <div class="progress-line"><span data-width="84%"></span></div>
-                        </div>
-                        <div class="skill-bar" style="margin-top: 20px;">
-                            <div class="skill-info">
-                                <span>Git, GitHub, HTML5, CSS3, Responsive Design &amp; OOP (English, Tamil)</span>
-                            </div>
-                            <div class="progress-line"><span data-width="85%"></span></div>
-                        </div>
+                        <p>
+                            At <strong>Leskode</strong>, I build custom business applications, automate cross-app workflows,
+                            and integrate third-party systems using REST APIs and secure authentication. Previously, I completed
+                            internships at <strong>Infosys Springboard</strong> and <strong>Elysium Technologies</strong>, and
+                            published my final-year AI face-recognition research in <strong>JTCASR (2026)</strong>.
+                        </p>
+                        <p class="tech-intro">Here are the core technologies I work with:</p>
+                        <ul class="skills-list">
+                            <li>Zoho Creator &amp; Deluge</li>
+                            <li>Zoho CRM, Books &amp; Flow</li>
+                            <li>Zoho Catalyst &amp; Bookings</li>
+                            <li>Zoho Campaigns &amp; Zoho One</li>
+                            <li>REST APIs &amp; Integrations</li>
+                            <li>Authentication, JWT &amp; RBAC</li>
+                            <li>Java &amp; Spring Boot</li>
+                            <li>Python, Django &amp; Flask</li>
+                            <li>MySQL &amp; MongoDB</li>
+                            <li>OpenCV, dlib &amp; Chart.js</li>
+                            <li>JavaScript, HTML5 &amp; CSS3</li>
+                            <li>Git, GitHub &amp; OOP</li>
+                        </ul>
                     </div>
 
-                    <div class="tab-contents" id="experience">
-                        <div class="journey-list">
-                            <div class="journey-card">
-                                <div class="journey-img-placeholder">
-                                    <i class="fas fa-building"></i>
-                                    <span>Leskode</span>
-                                </div>
-                                <div class="journey-info">
-                                    <h3>Software Developer (Apr 2026 – Present)</h3>
-                                    <h4>Leskode – Zoho Advanced Partner, Coimbatore</h4>
-                                    <p>
-                                        • Build Zoho Creator apps (forms, reports, workflows, dashboards) using Deluge scripting.<br>
-                                        • Automate processes across Zoho CRM, Books, Bookings, Campaigns, and Flow to reduce manual effort.<br>
-                                        • Build REST API integrations, implement authentication with third-party systems, and develop custom backend logic on Zoho Catalyst.<br>
-                                        • Gather requirements, troubleshoot issues, and deliver client &amp; internal workflow enhancements.
-                                    </p>
-                                </div>
-                            </div>
-                            <div class="journey-card">
-                                <div class="journey-img-placeholder">
-                                    <i class="fas fa-laptop-code"></i>
-                                    <span>Infosys Springboard</span>
-                                </div>
-                                <div class="journey-info">
-                                    <h3>Software Development Intern (Dec 2024 – Feb 2025)</h3>
-                                    <h4>Infosys Springboard — Interactive Fashion E-Commerce Platform</h4>
-                                    <p>
-                                        • Built a Flask &amp; MySQL e-commerce platform with JWT authentication, AWS S3 storage, RESTful APIs, and live Chart.js sales/inventory dashboards.
-                                    </p>
-                                </div>
-                            </div>
-                            <div class="journey-card">
-                                <div class="journey-img-placeholder">
-                                    <i class="fas fa-chart-line"></i>
-                                    <span>Elysium Technologies</span>
-                                </div>
-                                <div class="journey-info">
-                                    <h3>Data Science Intern (Jul 2024 • 3 Weeks)</h3>
-                                    <h4>Elysium Technologies — Mark Predictor</h4>
-                                    <p>
-                                        • Built a Mark Predictor model using the Random Forest machine learning algorithm.
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="tab-contents" id="education">
-                        <div class="journey-list">
-                            <div class="journey-card">
-                                <div class="journey-img-placeholder">
-                                    <i class="fas fa-university"></i>
-                                    <span>College</span>
-                                </div>
-                                <div class="journey-info">
-                                    <h3>B.E. – Computer Science and Engineering</h3>
-                                    <h4>Hindusthan Institute of Technology, Coimbatore</h4>
-                                    <p>2022 – 2026 • CGPA: 8.3</p>
-                                </div>
-                            </div>
-                            <div class="journey-card">
-                                <div class="journey-img-placeholder">
-                                    <i class="fas fa-school"></i>
-                                    <span>School</span>
-                                </div>
-                                <div class="journey-info">
-                                    <h3>Higher &amp; Secondary Education</h3>
-                                    <h4>TNPM Marimuthu Nadar Boys Higher Secondary School, Dhalavaipuram</h4>
-                                    <p>HSC • 2021 – 2022</p>
-                                    <hr style="border-color: rgba(255,255,255,0.1); margin: 10px 0;">
-                                    <h4>Ananda Vidyalaya Matriculation Higher Secondary School, Rajapalayam</h4>
-                                    <p>SSLC • 2019 – 2020</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="tab-contents" id="achievements">
-                        <div class="journey-list">
-                            <div class="journey-card">
-                                <div class="journey-img-placeholder">
-                                    <i class="fas fa-book-open"></i>
-                                    <span>Publication</span>
-                                </div>
-                                <div class="journey-info">
-                                    <h3>Published Research Paper (2026)</h3>
-                                    <h4>JTCASR, Vol. 10, Issue 1, 2026</h4>
-                                    <p>Automated Student Attendance Monitoring System (AI Face Recognition) achieving 96% accuracy using 128-D facial embeddings and 3-frame confirmation.</p>
-                                </div>
-                            </div>
-                            <div class="journey-card">
-                                <div class="journey-img-placeholder">
-                                    <i class="fas fa-certificate"></i>
-                                    <span>Certifications</span>
-                                </div>
-                                <div class="journey-info">
-                                    <h3>Certifications</h3>
-                                    <h4>Java Full Stack Developer • Pumo Technovation, Coimbatore</h4>
-                                    <p>Feb 2025 – Oct 2025</p>
-                                    <hr style="border-color: rgba(255,255,255,0.1); margin: 10px 0;">
-                                    <h4>Python Full Stack Developer • Pumo Technovation, Coimbatore</h4>
-                                    <p>Mar 2024 – Nov 2024</p>
-                                    <hr style="border-color: rgba(255,255,255,0.1); margin: 10px 0;">
-                                    <h4>Advanced Diploma in Java Programming (ADJP) • CSC Computer Software College, Rajapalayam</h4>
-                                    <p>Jul – Nov 2022</p>
+                    <div class="about-portrait-col">
+                        <div class="about-portrait-wrap">
+                            <div class="bc-photo-wrapper">
+                                <div class="bc-photo-frame">
+                                    <img src="images/about-portrait.jpg" alt="Kavusith Raja K" class="bc-photo-img">
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
+
+                <div class="about-facts-row">
+                    <div class="fact-card">
+                        <span class="fact-label">Current Role</span>
+                        <strong>Zoho Developer &bull; Leskode</strong>
+                        <p>Zoho Advanced Partner, Coimbatore (Apr 2026 &ndash; Present)</p>
+                    </div>
+                    <div class="fact-card">
+                        <span class="fact-label">Education</span>
+                        <strong>B.E. Computer Science &amp; Engineering</strong>
+                        <p>Hindusthan Institute of Technology &bull; CGPA: 8.3 (2022 &ndash; 2026)</p>
+                    </div>
+                    <div class="fact-card">
+                        <span class="fact-label">Publication</span>
+                        <strong>JTCASR, Vol. 10, Issue 1, 2026</strong>
+                        <p>AI Face Recognition Attendance System (96% accuracy)</p>
+                    </div>
+                    <div class="fact-card">
+                        <span class="fact-label">Languages &amp; Availability</span>
+                        <strong>English &amp; Tamil</strong>
+                        <p>Open to National &amp; International Opportunities</p>
+                    </div>
+                </div>
             </div>
-        </div>
-    </div>
-    <!---- --------services----------- -->
-    <div id="services">
-        <div class="container">
-            <h1 class="sub-title">Technical Expertise</h1>
-            <div class="services-list">
-                <div>
-                    <i class="fa-solid fa-code"></i>
-                    <h2>Zoho Platform &amp; Deluge</h2>
-                    <p>
-                        Custom Zoho Creator applications and multi-app business process automation.<br><br>
-                        • Zoho Creator forms, reports &amp; dashboards<br>
-                        • Automation across CRM, Books, Bookings, Campaigns &amp; Flow<br>
-                        • Zoho Catalyst serverless backend logic<br>
-                        <span style="font-weight:600;">Tech:</span> Creator • Deluge • Catalyst • CRM • Books • Flow
+        </section>
+
+        <!-- 02. Experience (Interactive Vertical Company Tabs) -->
+        <section id="experience" class="section">
+            <div class="container section-container narrow-container">
+                <h2 class="numbered-heading"><span>02.</span> Where I've Worked</h2>
+
+                <div class="exp-tabs-layout">
+                    <div class="exp-tab-list" role="tablist" aria-label="Work experience">
+                        <button type="button" class="exp-tab-btn active" role="tab" aria-selected="true"
+                            onclick="openExpTab(this, 'exp-leskode')">Leskode</button>
+                        <button type="button" class="exp-tab-btn" role="tab" aria-selected="false"
+                            onclick="openExpTab(this, 'exp-infosys')">Infosys Springboard</button>
+                        <button type="button" class="exp-tab-btn" role="tab" aria-selected="false"
+                            onclick="openExpTab(this, 'exp-elysium')">Elysium Technologies</button>
+                    </div>
+
+                    <div class="exp-panels">
+                        <div id="exp-leskode" class="exp-panel active" role="tabpanel">
+                            <h3>Software Developer <span class="exp-company">@ Leskode &ndash; Zoho Advanced Partner</span></h3>
+                            <p class="exp-range">April 2026 &ndash; Present &bull; Coimbatore, India</p>
+                            <ul class="exp-bullets">
+                                <li>Build Zoho Creator applications with structured forms, reports, workflows, and dashboards using Deluge scripting.</li>
+                                <li>Automate business processes across Zoho CRM, Books, Bookings, Campaigns, and Flow to reduce manual effort.</li>
+                                <li>Develop REST API integrations and implement secure authentication between Zoho applications and third-party systems.</li>
+                                <li>Build custom backend logic and extensions on Zoho Catalyst to expand native Zoho app capabilities.</li>
+                                <li>Gather requirements, troubleshoot production issues, and deliver enhancements for client and internal workflows.</li>
+                            </ul>
+                        </div>
+
+                        <div id="exp-infosys" class="exp-panel" role="tabpanel">
+                            <h3>Software Development Intern <span class="exp-company">@ Infosys Springboard</span></h3>
+                            <p class="exp-range">December 2024 &ndash; February 2025</p>
+                            <ul class="exp-bullets">
+                                <li>Built an Interactive Fashion E-Commerce Platform using Flask and MySQL with secure user authentication.</li>
+                                <li>Developed real-time analytics dashboards with Chart.js and RESTful APIs for live sales and inventory tracking.</li>
+                                <li>Implemented JWT-based authentication and integrated AWS S3 cloud storage for scalable asset management.</li>
+                            </ul>
+                        </div>
+
+                        <div id="exp-elysium" class="exp-panel" role="tabpanel">
+                            <h3>Data Science Intern <span class="exp-company">@ Elysium Technologies</span></h3>
+                            <p class="exp-range">July 2024 (3 weeks)</p>
+                            <ul class="exp-bullets">
+                                <li>Built a Mark Predictor machine learning model applying the Random Forest algorithm to student academic data.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03. Projects & Expertise -->
+        <section id="portfolio" class="section">
+            <div class="container section-container">
+                <h2 class="numbered-heading"><span>03.</span> Featured Projects &amp; Work</h2>
+
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <a href="https://github.com/kavusith/Attendance-Management-System" target="_blank" rel="noopener noreferrer" class="project-media" aria-label="View Attendance Management System on GitHub">
+                            <img src="images/project-attendance.svg" alt="Automated Student Attendance Monitoring System" width="450" height="400">
+                        </a>
+                        <div class="project-content">
+                            <span class="project-overline">Published Project &bull; JTCASR 2026</span>
+                            <h3>Automated Student Attendance Monitoring System</h3>
+                            <p>
+                                Built a Spring Boot and MySQL attendance system integrated with a Python face-recognition
+                                service (dlib, OpenCV), achieving 96% accuracy through 128-D facial embeddings and
+                                3-frame confirmation. Includes Role-Based Access Control (Admin, Faculty, Student),
+                                Chart.js shortage alerts, and Excel/PDF reports.
+                            </p>
+                            <ul class="project-tech-list">
+                                <li>Java</li>
+                                <li>Spring Boot</li>
+                                <li>MySQL</li>
+                                <li>Python</li>
+                                <li>dlib &amp; OpenCV</li>
+                                <li>Chart.js</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://github.com/kavusith/Attendance-Management-System" target="_blank" rel="noopener noreferrer" aria-label="View Attendance Management System on GitHub">
+                                    <i class="fab fa-github"></i>
+                                    <span>View Project</span>
+                                    <i class="fas fa-arrow-up-right-from-square link-ext"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-media">
+                            <img src="images/project-ecommerce.svg" alt="Interactive Fashion E-Commerce Platform" width="450" height="400">
+                        </div>
+                        <div class="project-content">
+                            <span class="project-overline">Infosys Springboard &bull; Dec 2024 &ndash; Feb 2025</span>
+                            <h3>Interactive Fashion E-Commerce Platform</h3>
+                            <p>
+                                Developed a Flask and MySQL e-commerce web application featuring RESTful APIs, real-time
+                                Chart.js dashboards for live sales and inventory tracking, JWT-based authentication, and
+                                AWS S3 cloud storage for secure, scalable asset management.
+                            </p>
+                            <ul class="project-tech-list">
+                                <li>Python</li>
+                                <li>Flask</li>
+                                <li>MySQL</li>
+                                <li>REST APIs</li>
+                                <li>JWT</li>
+                                <li>AWS S3</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://github.com/kavusith" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub">
+                                    <i class="fab fa-github"></i>
+                                    <span>GitHub Repo</span>
+                                    <i class="fas fa-arrow-up-right-from-square link-ext"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-media">
+                            <img src="images/project-zoho.svg" alt="Zoho Business Apps and API Integrations" width="450" height="400">
+                        </div>
+                        <div class="project-content">
+                            <span class="project-overline">Leskode &bull; Apr 2026 &ndash; Present</span>
+                            <h3>Zoho Multi-App Automation &amp; API Integrations</h3>
+                            <p>
+                                Engineered Zoho Creator applications, Deluge workflows, and custom Zoho Catalyst backend
+                                solutions with authenticated REST API integrations across Zoho CRM, Books, Bookings,
+                                Campaigns, and Flow to streamline client and internal operations.
+                            </p>
+                            <ul class="project-tech-list">
+                                <li>Zoho Creator</li>
+                                <li>Deluge</li>
+                                <li>Zoho Catalyst</li>
+                                <li>CRM &amp; Books</li>
+                                <li>Zoho Flow</li>
+                                <li>REST APIs</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="#contact" aria-label="Discuss Zoho Work">
+                                    <i class="fas fa-paper-plane"></i>
+                                    <span>Discuss Zoho Work</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Core Technical Services / Pillars -->
+                <div id="services" class="pillars-subsection">
+                    <h3 class="sub-heading-mono">Technical Capabilities</h3>
+                    <div class="pillars-grid">
+                        <div class="pillar-card">
+                            <div class="pillar-top">
+                                <i class="fa-solid fa-cubes"></i>
+                                <a href="#contact" aria-label="Inquire"><i class="fas fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                            <h4>Zoho Platform &amp; Deluge</h4>
+                            <p>Custom Zoho Creator forms, reports, dashboards, Zoho Catalyst backends, and workflow automation across CRM, Books, Bookings, Campaigns, and Flow.</p>
+                            <span class="pillar-tech">Creator &bull; Deluge &bull; Catalyst &bull; Flow</span>
+                        </div>
+                        <div class="pillar-card">
+                            <div class="pillar-top">
+                                <i class="fa-solid fa-shield-halved"></i>
+                                <a href="#contact" aria-label="Inquire"><i class="fas fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                            <h4>REST APIs &amp; Authentication</h4>
+                            <p>Secure third-party integrations, API authentication bridges, JWT token flows, and Role-Based Access Control (RBAC).</p>
+                            <span class="pillar-tech">REST APIs &bull; JWT &bull; RBAC &bull; AWS S3</span>
+                        </div>
+                        <div class="pillar-card">
+                            <div class="pillar-top">
+                                <i class="fa-solid fa-server"></i>
+                                <a href="#contact" aria-label="Inquire"><i class="fas fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                            <h4>Java &amp; Python Full-Stack</h4>
+                            <p>Scalable web applications with Spring Boot, Django, Flask, MySQL, MongoDB, Chart.js analytics, and OpenCV/dlib computer vision.</p>
+                            <span class="pillar-tech">Java &bull; Spring Boot &bull; Python &bull; Django</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04. Education & Certifications -->
+        <section id="credentials" class="section">
+            <div class="container section-container">
+                <h2 class="numbered-heading"><span>04.</span> Education &amp; Certifications</h2>
+
+                <div class="credentials-grid">
+                    <div class="cred-box">
+                        <h3 class="cred-group-title"><i class="fas fa-graduation-cap"></i> Education</h3>
+                        <div class="cred-item">
+                            <div class="cred-head">
+                                <strong>B.E. &ndash; Computer Science and Engineering</strong>
+                                <span class="cred-date">2022 &ndash; 2026</span>
+                            </div>
+                            <p>Hindusthan Institute of Technology, Coimbatore &bull; <strong>CGPA: 8.3</strong></p>
+                        </div>
+                        <div class="cred-item">
+                            <div class="cred-head">
+                                <strong>HSC (Higher Secondary)</strong>
+                                <span class="cred-date">2021 &ndash; 2022</span>
+                            </div>
+                            <p>TNPM Marimuthu Nadar Boys Higher Secondary School, Dhalavaipuram</p>
+                        </div>
+                        <div class="cred-item">
+                            <div class="cred-head">
+                                <strong>SSLC (Secondary School)</strong>
+                                <span class="cred-date">2019 &ndash; 2020</span>
+                            </div>
+                            <p>Ananda Vidyalaya Matriculation Higher Secondary School, Rajapalayam</p>
+                        </div>
+                    </div>
+
+                    <div class="cred-box">
+                        <h3 class="cred-group-title"><i class="fas fa-certificate"></i> Certifications &amp; Publication</h3>
+                        <div class="cred-item">
+                            <div class="cred-head">
+                                <strong>Java Full Stack Developer</strong>
+                                <span class="cred-date">Feb 2025 &ndash; Oct 2025</span>
+                            </div>
+                            <p>Pumo Technovation, Coimbatore</p>
+                        </div>
+                        <div class="cred-item">
+                            <div class="cred-head">
+                                <strong>Python Full Stack Developer</strong>
+                                <span class="cred-date">Mar 2024 &ndash; Nov 2024</span>
+                            </div>
+                            <p>Pumo Technovation, Coimbatore</p>
+                        </div>
+                        <div class="cred-item">
+                            <div class="cred-head">
+                                <strong>Advanced Diploma in Java Programming (ADJP)</strong>
+                                <span class="cred-date">Jul &ndash; Nov 2022</span>
+                            </div>
+                            <p>CSC Computer Software College, Rajapalayam</p>
+                        </div>
+                        <div class="cred-item cred-pub">
+                            <div class="cred-head">
+                                <strong>Published Research Paper</strong>
+                                <span class="cred-date">2026</span>
+                            </div>
+                            <p>JTCASR, Vol. 10, Issue 1, 2026 &mdash; Automated Student Attendance Monitoring System (AI Face Recognition)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 05. Contact -->
+        <section id="contact" class="section">
+            <div class="container section-container">
+                <div class="contact-header-center">
+                    <p class="contact-overline">05. What's Next?</p>
+                    <h2 class="contact-title">Get In Touch</h2>
+                    <p class="contact-subtitle">
+                        I'm open to Zoho Developer, Deluge, API Integration, and Full-Stack Software Developer roles in
+                        India and internationally. Feel free to reach out directly or send a message below.
                     </p>
-                    <a href="#portfolio">View Zoho work</a>
                 </div>
-                <div>
-                    <i class="fa-solid fa-crop-simple"></i>
-                    <h2>REST APIs &amp; Security</h2>
-                    <p>
-                        Reliable integrations connecting Zoho apps and web services with third-party systems.<br><br>
-                        • REST API &amp; third-party integrations<br>
-                        • JWT &amp; session-based authentication<br>
-                        • Role-Based Access Control (RBAC)<br>
-                        <span style="font-weight:600;">Tech:</span> REST APIs • JWT • RBAC • Authentication • AWS S3
-                    </p>
-                    <a href="#contact">Get in touch</a>
-                </div>
-                <div>
-                    <i class="fa-brands fa-app-store"></i>
-                    <h2>Java &amp; Python Full-Stack</h2>
-                    <p>
-                        Scalable backend web applications, real-time analytics, and AI/ML solutions.<br><br>
-                        • Spring Boot, Django &amp; Flask backends<br>
-                        • OpenCV &amp; dlib face-recognition services<br>
-                        • Chart.js dashboards with Excel/PDF reports<br>
-                        <span style="font-weight:600;">Tech:</span> Java • Spring Boot • Python • Django • MySQL • MongoDB
-                    </p>
-                    <a href="#portfolio">Explore projects</a>
+
+                <div class="contact-grid">
+                    <div class="contact-info-box">
+                        <a href="mailto:kavusithkadalrajan@gmail.com" class="contact-row-link">
+                            <i class="fas fa-envelope"></i>
+                            <span>kavusithkadalrajan@gmail.com</span>
+                        </a>
+                        <a href="tel:+918778354429" class="contact-row-link">
+                            <i class="fas fa-phone"></i>
+                            <span>+91 8778354429</span>
+                        </a>
+                        <div class="contact-row-link">
+                            <i class="fas fa-location-dot"></i>
+                            <span>Coimbatore, Tamil Nadu, India</span>
+                        </div>
+                        <div class="contact-social-btns">
+                            <a href="https://www.linkedin.com/in/kavusith-raja-k" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i> LinkedIn
+                            </a>
+                            <a href="https://github.com/kavusith" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                        </div>
+                        <a href="images/Resume.pdf" download="Kavusith_Raja_K_Resume.pdf" class="btn-mono-outline">
+                            <i class="fas fa-download"></i> Download CV
+                        </a>
+                    </div>
+
+                    <div class="contact-form-box">
+                        <form name="submit-to-google-sheet">
+                            <input type="text" name="Name" placeholder="Your Name" required>
+                            <input type="email" name="email" placeholder="Your Email" required>
+                            <textarea name="Message" rows="5" placeholder="Your Message" required></textarea>
+                            <button type="submit" class="btn-mono-outline">Say Hello</button>
+                        </form>
+                        <span id="msg"></span>
+                    </div>
                 </div>
             </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-mobile-socials">
+            <a href="https://github.com/kavusith" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/kavusith-raja-k" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="mailto:kavusithkadalrajan@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            <a href="tel:+918778354429" aria-label="Phone"><i class="fas fa-phone"></i></a>
         </div>
-    </div>
+        <p>Built by Kavusith Raja K &bull; Coimbatore, India &bull; &copy; 2026</p>
+    </footer>
 
+    <button id="backToTop" class="back-to-top" title="Go to top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
 
-    <!---- --------Portfolio----------- -->
-    <div id="portfolio">
-        <div class="container">
-            <h1 class="sub-title">Projects &amp; Work</h1>
-            <div class="work-list">
-                <div class="work">
-                    <img src="images/project-attendance.svg" alt="Automated Student Attendance Monitoring System" width="450" height="400">
-                    <div class="layer">
-                        <h3>AI Face Recognition Attendance</h3>
-                        <p>Spring Boot &amp; MySQL system with Python (dlib, OpenCV) achieving 96% accuracy, RBAC, Chart.js alerts, and Excel/PDF reports. Published in JTCASR (2026).</p>
-                        <a href="https://github.com/kavusith" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub"><i
-                                class="fa-solid fa-up-right-from-square"></i></a>
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="images/project-ecommerce.svg" alt="Interactive Fashion E-Commerce Platform" width="450" height="400">
-                    <div class="layer">
-                        <h3>Fashion E-Commerce Analytics</h3>
-                        <p>Infosys Springboard internship project using Flask, MySQL, RESTful APIs, Chart.js live sales/inventory dashboards, JWT auth, and AWS S3 storage.</p>
-                        <a href="https://github.com/kavusith" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub"><i
-                                class="fa-solid fa-up-right-from-square"></i></a>
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="images/project-zoho.svg" alt="Zoho Business Apps and API Integrations" width="450" height="400">
-                    <div class="layer">
-                        <h3>Zoho Apps &amp; API Integrations</h3>
-                        <p>Zoho Creator apps, Deluge workflows, Zoho Catalyst custom backends, and authenticated REST API integrations across CRM, Books, Bookings, Campaigns, and Flow at Leskode.</p>
-                        <a href="#contact" aria-label="Contact about Zoho experience"><i
-                                class="fa-solid fa-up-right-from-square"></i></a>
-                    </div>
-                </div>
-            </div>
-            <a href="https://github.com/kavusith" target="_blank" rel="noopener noreferrer" class="btn">View GitHub</a>
-        </div>
-    </div>
-    <!---- --------contact----------- -->
-    <div id="contact">
-        <div class="container">
-            <div class="row">
-                <div class="contact-left">
-                    <h1 class="sub-title">Contact Me</h1>
-                    <p><i class="fas fa-paper-plane"></i> kavusithkadalrajan@gmail.com</p>
-                    <p><i class="fas fa-phone-square-alt"></i> +91 8778354429</p>
-                    <p><i class="fas fa-map-marker-alt"></i> Coimbatore, Tamil Nadu, India</p>
-                    <div class="social-icons">
-                        <a href="https://www.linkedin.com/in/kavusith-raja-k" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                        <a href="https://github.com/kavusith" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                        <a href="mailto:kavusithkadalrajan@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-                    </div>
-                    <a href="images/Resume.pdf" download="Kavusith_Raja_K_Resume.pdf" class="btn btn2">Download CV</a>
-                </div>
-                <div class="contact-right">
-                    <form name="submit-to-google-sheet">
-                        <input type="text" name="Name" placeholder="Your Name">
-                        <input type="email" name="email" placeholder="Your Email" required>
-                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
-                        <button type="submit" class="btn btn2">Submit</button>
-                    </form>
-                    <span id="msg"> </span>
-                </div>
-            </div>
-        </div>
-        <footer class="professional-footer">
-            <div class="container">
-                <div class="footer-socials">
-                    <a href="https://github.com/kavusith" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/kavusith-raja-k" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="mailto:kavusithkadalrajan@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-                    <a href="tel:+918778354429" aria-label="Phone"><i class="fas fa-phone"></i></a>
-                </div>
-                <div class="copyright">
-                    <p>© 2026 Kavusith Raja K. <i class="fas fa-heart"></i> All rights reserved.</p>
-                </div>
-            </div>
-        </footer>
+    <script>
+        var sidemenu = document.getElementById("sidemenu");
+        function openmenu() {
+            sidemenu.classList.add("open");
+        }
+        function closemenu() {
+            sidemenu.classList.remove("open");
+        }
+        document.querySelectorAll('#sidemenu a').forEach(function (link) {
+            link.addEventListener('click', closemenu);
+        });
+    </script>
+    <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbzS3OJi1LvMqpL_80ZxNtqYkep8i5ancTUqNwPRx0hcgRLl56YwKcCktxdOUQQM2NMKMw/exec';
+        const form = document.forms['submit-to-google-sheet'];
+        const msg = document.getElementById("msg");
 
+        form.addEventListener('submit', e => {
+            e.preventDefault();
+            fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+                .then(response => {
+                    msg.innerHTML = "Message sent successfully!";
+                    msg.classList.add("visible");
+                    setTimeout(function () {
+                        msg.innerHTML = "";
+                        msg.classList.remove("visible");
+                    }, 5000);
+                    form.reset();
+                })
+                .catch(error => console.error('Error!', error.message));
+        });
+    </script>
 
-
-
-
-        <script>
-            var sidemenu = document.getElementById("sidemenu");
-            function openmenu() {
-                sidemenu.style.right = "0";
-            }
-            function closemenu() {
-                sidemenu.style.right = "-200px";
-
-            }  
-        </script>
-        <script>
-
-            const scriptURL = 'https://script.google.com/macros/s/AKfycbzS3OJi1LvMqpL_80ZxNtqYkep8i5ancTUqNwPRx0hcgRLl56YwKcCktxdOUQQM2NMKMw/exec'
-            const form = document.forms['submit-to-google-sheet']
-            const msg = document.getElementById("msg");
-
-            form.addEventListener('submit', e => {
-                e.preventDefault()
-                fetch(scriptURL, { method: 'POST', body: new FormData(form) })
-                    .then(response => {
-                        msg.innerHTML = "Message sent successfully"
-                        setTimeout(function () {
-                            msg.innerHTML = ""
-                        }, 5000)
-                        form.reset()
-                    })
-                    .catch(error => console.error('Error!', error.message))
-            })
-        </script>
-
-        <!-- Typed.js for typing animation -->
-        <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
-        <script>
-            var typed = new Typed('.typing-text', {
-                strings: ['Zoho Creator & Deluge Developer', 'API Integration Developer', 'Java & Python Full-Stack Developer'],
-                typeSpeed: 60,
-                backSpeed: 40,
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        if (typeof Typed !== 'undefined') {
+            new Typed('.typing-text', {
+                strings: [
+                    'Zoho Developer.',
+                    'Zoho Creator & Deluge Specialist.',
+                    'REST API & Integration Engineer.',
+                    'Java & Python Full-Stack Developer.'
+                ],
+                typeSpeed: 50,
+                backSpeed: 30,
+                backDelay: 1800,
                 loop: true
             });
+        }
 
-
-        </script>
-
-        <!-- ScrollReveal & Counters -->
-        <script src="https://unpkg.com/scrollreveal"></script>
-        <script>
-            // ScrollReveal Animations
-            if (typeof ScrollReveal !== 'undefined') {
-                const sr = ScrollReveal({
-                    distance: '50px',
-                    duration: 1000,
-                    easing: 'ease-in-out',
-                    reset: true
-                });
-
-                sr.reveal('.header-text h1', { delay: 200, origin: 'bottom' });
-                sr.reveal('.role-text, .current-role', { delay: 300, origin: 'bottom' });
-                sr.reveal('.about-col-1', { delay: 200, origin: 'left' });
-                sr.reveal('.about-col-2', { delay: 200, origin: 'right' });
-                sr.reveal('.sub-title', { delay: 100, origin: 'bottom' });
-                sr.reveal('.services-list div', { interval: 200, origin: 'bottom' });
-                sr.reveal('.work', { interval: 200, origin: 'bottom' });
-            }
-
-            // Skill Progress Animation on Scroll
-            const skillSpans = document.querySelectorAll('.progress-line span');
-            const animateSkills = () => {
-                skillSpans.forEach(span => {
-                    const rect = span.getBoundingClientRect();
-                    if (rect.top < window.innerHeight && rect.bottom > 0) {
-                        span.style.width = span.getAttribute('data-width');
-                    } else {
-                        span.style.width = '0%'; // Reset for replay
-                    }
-                });
-            };
-            window.addEventListener('scroll', animateSkills);
-            animateSkills(); // Initial trigger
-
-            // Counter Animation
-            const counters = document.querySelectorAll('.counter');
-            const animateCounters = () => {
-                counters.forEach(counter => {
-                    const rect = counter.getBoundingClientRect();
-                    if (rect.top < window.innerHeight && rect.bottom > 0 && !counter.classList.contains('animated')) {
-                        counter.classList.add('animated');
-                        const target = +counter.getAttribute('data-target');
-                        const duration = 2000;
-                        const increment = target / (duration / 16);
-                        let current = 0;
-                        const updateCounter = () => {
-                            current += increment;
-                            if (current < target) {
-                                counter.innerText = Math.ceil(current);
-                                requestAnimationFrame(updateCounter);
-                            } else {
-                                counter.innerText = target;
-                            }
-                        };
-                        updateCounter();
-                    }
-                });
-            };
-            window.addEventListener('scroll', animateCounters);
-
-            // Back to Top Button Logic
-            const backToTopBtn = document.getElementById("backToTop");
-            if (backToTopBtn) {
-                window.addEventListener('scroll', () => {
-                    if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
-                        backToTopBtn.classList.add("show");
-                    } else {
-                        backToTopBtn.classList.remove("show");
-                    }
-                });
-                backToTopBtn.addEventListener('click', () => {
-                    window.scrollTo({ top: 0, behavior: 'smooth' });
-                });
-            }
-
-            // Tab Switching Logic
-            const tablinks = document.getElementsByClassName("tab-links");
-            const tabcontents = document.getElementsByClassName("tab-contents");
-
-            function opentab(tabElement, tabname) {
-                for (let tablink of tablinks) {
-                    tablink.classList.remove("active-link");
-                }
-                for (let tabcontent of tabcontents) {
-                    tabcontent.classList.remove("active-tab");
-                }
-                tabElement.classList.add("active-link");
-                document.getElementById(tabname).classList.add("active-tab");
-            }
-
-            // Sticky Navbar and Active Section Highlight
-            const nav = document.querySelector('nav');
-            const navSections = document.querySelectorAll('#header, #about, #services, #portfolio, #contact');
-            const navDots = document.querySelectorAll('.nav-dot');
-            const navLinks = document.querySelectorAll('nav ul li a');
-
-            window.addEventListener('scroll', () => {
-                // Sticky Navbar Shrink
-                if (window.scrollY > 50) {
-                    nav.classList.add('sticky');
-                } else {
-                    nav.classList.remove('sticky');
-                }
-
-                // Active Section Highlighting
-                let current = '';
-                navSections.forEach(section => {
-                    const sectionTop = section.offsetTop;
-                    const sectionHeight = section.clientHeight;
-                    if (window.scrollY >= (sectionTop - sectionHeight / 3)) {
-                        current = section.getAttribute('id');
-                    }
-                });
-
-                navDots.forEach(dot => {
-                    dot.classList.remove('active');
-                    const tooltipText = dot.getAttribute('data-tooltip').toLowerCase().replace(' ', '');
-                    const currentClean = current.replace(' ', '');
-
-                    if (tooltipText === currentClean) {
-                        dot.classList.add('active');
-                    }
-                    if (currentClean === 'header' && dot.getAttribute('data-tooltip') === 'Home') {
-                        dot.classList.add('active');
-                    }
-                });
-
-                navLinks.forEach(link => {
-                    link.classList.remove('active');
-                    if (link.getAttribute('href').includes(current) && current !== "") {
-                        link.classList.add('active');
-                    }
-                });
+        function openExpTab(btn, panelId) {
+            document.querySelectorAll('.exp-tab-btn').forEach(b => {
+                b.classList.remove('active');
+                b.setAttribute('aria-selected', 'false');
             });
-        </script>
+            document.querySelectorAll('.exp-panel').forEach(p => p.classList.remove('active'));
+            btn.classList.add('active');
+            btn.setAttribute('aria-selected', 'true');
+            document.getElementById(panelId).classList.add('active');
+        }
 
-        <!-- Back to Top Button -->
-        <button id="backToTop" class="back-to-top" title="Go to top">
-            <i class="fas fa-arrow-up"></i>
-        </button>
+        const backToTopBtn = document.getElementById("backToTop");
+        const nav = document.getElementById("navbar");
+
+        window.addEventListener('scroll', () => {
+            if (nav) {
+                nav.classList.toggle('sticky', window.scrollY > 30);
+            }
+            if (backToTopBtn) {
+                backToTopBtn.classList.toggle('show', window.scrollY > 320);
+            }
+        }, { passive: true });
+
+        if (backToTopBtn) {
+            backToTopBtn.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        }
+    </script>
 </body>
 
 </html>
